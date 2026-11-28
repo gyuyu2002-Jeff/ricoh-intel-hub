@@ -3698,13 +3698,14 @@
     "today": "2026-11-28",
     "status": "complete",
     "latest_attempt_status": "failed",
-    "latest_attempt_at": "2026-11-28 20:54",
+    "latest_attempt_at": "2026-11-29 01:49",
     "source": "政府電子採購網每日公告資料",
     "successful_dates": [
       "2026-11-27",
       "2026-11-26"
     ],
     "failed_dates": [
+      "2026-11-29",
       "2026-11-28"
     ],
     "maintenance": {
