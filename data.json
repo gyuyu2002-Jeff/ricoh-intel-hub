@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 04:42",
+  "last_updated": "2026-11-29 09:37",
   "tenders": [
     {
       "city": "台東縣",
@@ -3710,7 +3710,7 @@
     ],
     "maintenance": {
       "status": "partial",
-      "last_run_at": "2026-11-29 04:42"
+      "last_run_at": "2026-11-29 09:37"
     }
   }
 }
