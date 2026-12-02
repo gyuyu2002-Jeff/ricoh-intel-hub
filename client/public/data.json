@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 15:29",
+  "last_updated": "2026-12-02 19:17",
   "tenders": [
     {
       "city": "高雄市",
@@ -3740,7 +3740,42 @@
       "sub_type": "main",
       "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261202&fn=BDM-3-71349661.xml",
       "winner": "國碩資訊科技有限公司",
-      "history_records": [],
+      "history_records": [
+        {
+          "award_date": "2024-12-02",
+          "year": 2024,
+          "title": "114年度新北市泰山區公所影印機租賃",
+          "job_number": "T1790",
+          "budget": 604000,
+          "award_price": 429000,
+          "discount_rate": 71.0,
+          "winner": "國碩資訊科技有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA3MzEwMTk=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標資料查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "新北市泰山區公所",
+          "source_unit_id": "3.82.62",
+          "is_stale": false
+        },
+        {
+          "award_date": "2022-12-01",
+          "year": 2022,
+          "title": "112年度新北市泰山區公所影印機租賃",
+          "job_number": "T1736",
+          "budget": 493200,
+          "award_price": 345500,
+          "discount_rate": 70.1,
+          "winner": "國碩資訊科技有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzAxNjMyMDk=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標資料查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "新北市泰山區公所",
+          "source_unit_id": "3.82.62",
+          "is_stale": false
+        }
+      ],
       "relevance": {
         "status": "included",
         "category": "office_output_equipment",
@@ -4461,7 +4496,7 @@
     "failed_dates": [],
     "maintenance": {
       "status": "complete",
-      "last_run_at": "2026-12-01 11:04"
+      "last_run_at": "2026-12-02 19:17"
     }
   }
 }
