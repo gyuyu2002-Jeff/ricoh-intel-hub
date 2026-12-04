@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 19:11",
+  "last_updated": "2026-12-05 02:35",
   "tenders": [
     {
       "city": "台南市",
@@ -1860,34 +1860,6 @@
       }
     },
     {
-      "city": "台北市",
-      "city_source": "機關地址／開標地點",
-      "city_confidence": "high",
-      "title": "高電阻資料掃描器1具",
-      "unit": "台灣電力股份有限公司綜合研究所",
-      "unit_id": "3.13.32.45",
-      "job_number": "5461511202",
-      "publish_date": "2026-11-25",
-      "publish_date_confidence": "verified",
-      "deadline": "2026-12-04",
-      "deadline_confidence": "verified",
-      "award_date": "",
-      "budget": "無公開數據",
-      "award_price": "",
-      "stage": "公開徵求價單",
-      "stream": "peripherals",
-      "sub_type": "scanner",
-      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261125&fn=PPW-1-70124220.xml",
-      "history_records": [],
-      "relevance": {
-        "status": "included",
-        "category": "scanner",
-        "confidence": "high",
-        "stream": "peripherals",
-        "sub_type": "scanner"
-      }
-    },
-    {
       "city": "新北市",
       "city_source": "履約地點",
       "city_confidence": "high",
@@ -3294,117 +3266,6 @@
   "review_candidates": [],
   "forecasted_tenders": [
     {
-      "id": "forecast-04861064-複合機租賃財物採購案-standard",
-      "unit_id": "04861064",
-      "unit": "社團法人中華民國工業安全衛生協會",
-      "city": "未分類",
-      "series_title": "複合機租賃財物採購案",
-      "predicted_title": "115-116年複合機租賃財物採購案",
-      "latest_title": "114年度複合機租賃財物採購案",
-      "latest_job_number": "11304",
-      "latest_source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA3NTQ3NDc=",
-      "latest_award_date": "2024-12-19",
-      "latest_award_price": 258250,
-      "latest_award_price_str": "NT$ 258,250",
-      "latest_winner": "台灣佳能 (Canon)",
-      "predicted_date": "2026-11-04",
-      "predicted_month": "2026年11月",
-      "predicted_range": "2026年11月 ～ 2026年12月",
-      "predicted_range_start": "2026-11-04",
-      "predicted_range_end": "2026-12-04",
-      "prediction_as_of": "2026-12-04",
-      "cadence_months": 24,
-      "cadence_summary": "依歷史決標間隔推估約 24 個月",
-      "history_count": 2,
-      "history_track": [
-        {
-          "title": "112年度複合機租賃財物採購案",
-          "job_number": "11105",
-          "award_price": 235750,
-          "discount_rate": 100.0,
-          "winner": "台灣佳能 (Canon)",
-          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzAxNzA1OTI=",
-          "date": "2022-12-13",
-          "month": "2022-12",
-          "index": 1
-        },
-        {
-          "title": "114年度複合機租賃財物採購案",
-          "job_number": "11304",
-          "award_price": 258250,
-          "discount_rate": 100.0,
-          "winner": "台灣佳能 (Canon)",
-          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA3NTQ3NDc=",
-          "date": "2024-12-19",
-          "month": "2024-12",
-          "index": 2
-        }
-      ],
-      "current_status": {
-        "status": "pending",
-        "date": "",
-        "job_number": "",
-        "stage": "待查核公告",
-        "title": ""
-      },
-      "prediction_basis": {
-        "method": "historical_interval",
-        "source_count": 2,
-        "lead_time_days": 45,
-        "contract_end_verified": false
-      }
-    },
-    {
-      "id": "forecast-3.7-財政部及二手黑白影印機租賃採購案-standard",
-      "unit_id": "3.7",
-      "unit": "財政部",
-      "city": "未分類",
-      "series_title": "財政部及二手黑白影印機租賃採購案",
-      "predicted_title": "115-116年財政部及二手黑白影印機租賃採購案",
-      "latest_title": "財政部114年及115年二手黑白(彩色)影印機租賃採購案",
-      "latest_job_number": "1130011",
-      "latest_source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20241219&fn=BDM-2-70745665.xml",
-      "latest_award_date": "2024-12-19",
-      "latest_award_price": 2229672,
-      "latest_award_price_str": "NT$ 2,229,672",
-      "latest_winner": "言瑞開發科技股份有限公司",
-      "predicted_date": "2026-11-04",
-      "predicted_month": "2026年11月",
-      "predicted_range": "2026年11月 ～ 2026年12月",
-      "predicted_range_start": "2026-11-04",
-      "predicted_range_end": "2026-12-04",
-      "prediction_as_of": "2026-12-04",
-      "cadence_months": 24,
-      "cadence_summary": "資料不足，暫以預設 24 個月推估",
-      "history_count": 1,
-      "history_track": [
-        {
-          "title": "財政部114年及115年二手黑白(彩色)影印機租賃採購案",
-          "job_number": "1130011",
-          "award_price": 2229672,
-          "discount_rate": 74.3,
-          "winner": "言瑞開發科技股份有限公司",
-          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20241219&fn=BDM-2-70745665.xml",
-          "date": "2024-12-19",
-          "month": "2024-12",
-          "index": 1
-        }
-      ],
-      "current_status": {
-        "status": "pending",
-        "date": "",
-        "job_number": "",
-        "stage": "待查核公告",
-        "title": ""
-      },
-      "prediction_basis": {
-        "method": "default_assumption",
-        "source_count": 1,
-        "lead_time_days": 45,
-        "contract_end_verified": false
-      }
-    },
-    {
       "id": "forecast-3.76.47-彰化縣政府複合式影印機租賃採購案-standard",
       "unit_id": "3.76.47",
       "unit": "彰化縣政府",
@@ -3423,7 +3284,7 @@
       "predicted_range": "2026年11月 ～ 2026年12月",
       "predicted_range_start": "2026-11-12",
       "predicted_range_end": "2026-12-12",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 36,
       "cadence_summary": "依歷史決標間隔推估約 36 個月",
       "history_count": 3,
@@ -3496,7 +3357,7 @@
       "predicted_range": "2026年12月 ～ 2026年12月",
       "predicted_range_start": "2026-12-01",
       "predicted_range_end": "2026-12-31",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 12,
       "cadence_summary": "依歷史決標間隔推估約 12 個月",
       "history_count": 2,
@@ -3557,7 +3418,7 @@
       "predicted_range": "2026年12月 ～ 2027年01月",
       "predicted_range_start": "2026-12-09",
       "predicted_range_end": "2027-01-08",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 24,
       "cadence_summary": "資料不足，暫以預設 24 個月推估",
       "history_count": 1,
@@ -3607,7 +3468,7 @@
       "predicted_range": "2026年12月 ～ 2027年01月",
       "predicted_range_start": "2026-12-30",
       "predicted_range_end": "2027-01-29",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 24,
       "cadence_summary": "依歷史決標間隔推估約 24 個月",
       "history_count": 2,
@@ -3668,7 +3529,7 @@
       "predicted_range": "2027年01月 ～ 2027年02月",
       "predicted_range_start": "2027-01-23",
       "predicted_range_end": "2027-02-22",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 12,
       "cadence_summary": "依歷史決標間隔推估約 12 個月",
       "history_count": 21,
@@ -3762,7 +3623,7 @@
       "predicted_range": "2027年01月 ～ 2027年03月",
       "predicted_range_start": "2027-01-30",
       "predicted_range_end": "2027-03-01",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 12,
       "cadence_summary": "依歷史決標間隔推估約 12 個月",
       "history_count": 5,
@@ -3856,7 +3717,7 @@
       "predicted_range": "2027年03月 ～ 2027年04月",
       "predicted_range_start": "2027-03-02",
       "predicted_range_end": "2027-04-01",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 24,
       "cadence_summary": "資料不足，暫以預設 24 個月推估",
       "history_count": 1,
@@ -3906,7 +3767,7 @@
       "predicted_range": "2027年04月 ～ 2027年05月",
       "predicted_range_start": "2027-04-14",
       "predicted_range_end": "2027-05-14",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 24,
       "cadence_summary": "資料不足，暫以預設 24 個月推估",
       "history_count": 1,
@@ -3956,7 +3817,7 @@
       "predicted_range": "2027年05月 ～ 2027年06月",
       "predicted_range_start": "2027-05-17",
       "predicted_range_end": "2027-06-16",
-      "prediction_as_of": "2026-12-04",
+      "prediction_as_of": "2026-12-05",
       "cadence_months": 24,
       "cadence_summary": "資料不足，暫以預設 24 個月推估",
       "history_count": 1,
@@ -3989,14 +3850,14 @@
     }
   ],
   "collection_status": {
-    "today": "2026-12-04",
+    "today": "2026-12-05",
     "status": "complete",
     "latest_attempt_status": "complete",
-    "latest_attempt_at": "2026-12-04 19:11",
+    "latest_attempt_at": "2026-12-05 02:35",
     "source": "政府電子採購網每日公告資料",
     "successful_dates": [
-      "2026-12-04",
-      "2026-12-03"
+      "2026-12-05",
+      "2026-12-04"
     ],
     "failed_dates": [],
     "maintenance": {
