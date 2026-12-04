@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 05:40",
+  "last_updated": "2026-12-04 17:12",
   "tenders": [
     {
       "city": "台南市",
@@ -4001,7 +4001,7 @@
     "failed_dates": [],
     "maintenance": {
       "status": "complete",
-      "last_run_at": "2026-12-03 23:26"
+      "last_run_at": "2026-12-04 17:12"
     }
   }
 }
