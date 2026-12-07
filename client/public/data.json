@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 05:04",
+  "last_updated": "2026-12-07 11:32",
   "tenders": [
     {
       "city": "台北市",
@@ -113,6 +113,34 @@
         "confidence": "high",
         "stream": "copier",
         "sub_type": "main"
+      }
+    },
+    {
+      "city": "桃園市",
+      "city_source": "機關地址／開標地點",
+      "city_confidence": "high",
+      "title": "碳粉匣一批",
+      "unit": "國家原子能科技研究院",
+      "unit_id": "02717206",
+      "job_number": "115D003219",
+      "publish_date": "2026-12-07",
+      "publish_date_confidence": "verified",
+      "deadline": "2026-12-09",
+      "deadline_confidence": "verified",
+      "award_date": "",
+      "budget": "無公開數據",
+      "award_price": "",
+      "stage": "公開徵求價單",
+      "stream": "peripherals",
+      "sub_type": "supplies",
+      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261207&fn=PPW-1-70125400.xml",
+      "history_records": [],
+      "relevance": {
+        "status": "included",
+        "category": "supplies",
+        "confidence": "high",
+        "stream": "peripherals",
+        "sub_type": "supplies"
       }
     },
     {
@@ -2245,6 +2273,87 @@
       }
     },
     {
+      "city": "台中市",
+      "city_source": "履約地點",
+      "city_confidence": "high",
+      "title": "116年度成功國中二手影印機租賃",
+      "unit": "臺中市立成功國民中學",
+      "unit_id": "3.87.6.3",
+      "job_number": "11512",
+      "publish_date": "2026-11-18",
+      "publish_date_confidence": "verified",
+      "deadline": "2026-11-23",
+      "deadline_confidence": "verified",
+      "award_date": "2026-12-02",
+      "budget": "NT$ 234,600",
+      "award_price": "NT$ 204,760",
+      "stage": "已決標",
+      "stream": "copier",
+      "sub_type": "main",
+      "tender_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNTU3MDI=",
+      "winner": "言瑞實業有限公司",
+      "history_records": [
+        {
+          "award_date": "2024-12-05",
+          "year": 2024,
+          "title": "114年度成功國中二手影印機租賃",
+          "job_number": "11313",
+          "budget": 223650,
+          "award_price": 181200,
+          "discount_rate": 81.0,
+          "winner": "言瑞實業有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA3MzU0ODI=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "臺中市立成功國民中學",
+          "source_unit_id": "3.87.6.3",
+          "is_stale": false
+        },
+        {
+          "award_date": "2022-12-16",
+          "year": 2022,
+          "title": "112年度成功國中二手影印機租賃",
+          "job_number": "11112",
+          "budget": 168900,
+          "award_price": 167400,
+          "discount_rate": 99.1,
+          "winner": "言瑞開發科技股份有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzAxNzc1ODg=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "臺中市立成功國民中學",
+          "source_unit_id": "3.87.6.3",
+          "is_stale": false
+        },
+        {
+          "award_date": "2020-01-17",
+          "year": 2020,
+          "title": "109年度校內影印機租賃",
+          "job_number": "10901",
+          "budget": 140000,
+          "award_price": 129400,
+          "discount_rate": 92.4,
+          "winner": "揚文企業有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20200117&fn=BDM-1-52997567.xml",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "臺中市立成功國民中學",
+          "source_unit_id": "3.87.6.3",
+          "is_stale": true
+        }
+      ],
+      "relevance": {
+        "status": "included",
+        "category": "office_output_equipment",
+        "confidence": "high",
+        "stream": "copier",
+        "sub_type": "main"
+      }
+    },
+    {
       "city": "桃園市",
       "city_source": "履約地點",
       "city_confidence": "high",
@@ -4179,7 +4288,7 @@
     "today": "2026-12-07",
     "status": "complete",
     "latest_attempt_status": "complete",
-    "latest_attempt_at": "2026-12-07 02:26",
+    "latest_attempt_at": "2026-12-07 11:32",
     "source": "政府電子採購網每日公告資料",
     "successful_dates": [
       "2026-12-07",
