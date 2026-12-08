@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 07:30",
+  "last_updated": "2026-12-08 10:39",
   "tenders": [
     {
       "city": "桃園市",
@@ -4267,7 +4267,7 @@
     "failed_dates": [],
     "maintenance": {
       "status": "complete",
-      "last_run_at": "2026-12-07 05:04"
+      "last_run_at": "2026-12-08 10:39"
     }
   }
 }
