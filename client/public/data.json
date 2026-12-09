@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 07:42",
+  "last_updated": "2026-12-09 14:51",
   "tenders": [
     {
       "city": "新北市",
@@ -301,6 +301,52 @@
         "confidence": "high",
         "stream": "peripherals",
         "sub_type": "scanner"
+      }
+    },
+    {
+      "city": "新北市",
+      "city_source": "履約地點",
+      "city_confidence": "high",
+      "title": "116年度柑園國小影印機租賃採購",
+      "unit": "新北市樹林區柑園國民小學",
+      "unit_id": "3.82.8.92",
+      "job_number": "gyes-1151116A",
+      "publish_date": "2026-12-09",
+      "publish_date_confidence": "verified",
+      "deadline": "2026-12-08",
+      "deadline_confidence": "verified",
+      "award_date": "",
+      "budget": "無公開數據",
+      "award_price": "",
+      "stage": "無法決標",
+      "stream": "copier",
+      "sub_type": "main",
+      "tender_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/nonAtm?pk=NzEzNTk5NjY=",
+      "history_records": [
+        {
+          "award_date": "2025-05-29",
+          "year": 2025,
+          "title": "影印機租賃採購案",
+          "job_number": "gyes-1140529",
+          "budget": 200400,
+          "award_price": 168948,
+          "discount_rate": 84.3,
+          "winner": "知億有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA4OTAzNTI=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "新北市樹林區柑園國民小學",
+          "source_unit_id": "3.82.8.92",
+          "is_stale": false
+        }
+      ],
+      "relevance": {
+        "status": "included",
+        "category": "office_output_equipment",
+        "confidence": "high",
+        "stream": "copier",
+        "sub_type": "main"
       }
     },
     {
@@ -971,52 +1017,6 @@
       }
     },
     {
-      "city": "新北市",
-      "city_source": "履約地點",
-      "city_confidence": "high",
-      "title": "116年度柑園國小影印機租賃採購",
-      "unit": "新北市樹林區柑園國民小學",
-      "unit_id": "3.82.8.92",
-      "job_number": "gyes-1151116A",
-      "publish_date": "2026-12-03",
-      "publish_date_confidence": "verified",
-      "deadline": "2026-12-08",
-      "deadline_confidence": "verified",
-      "award_date": "",
-      "budget": "無公開數據",
-      "award_price": "",
-      "stage": "無法決標",
-      "stream": "copier",
-      "sub_type": "main",
-      "tender_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/nonAtm?pk=NzEzNTA5MjI=",
-      "history_records": [
-        {
-          "award_date": "2025-05-29",
-          "year": 2025,
-          "title": "影印機租賃採購案",
-          "job_number": "gyes-1140529",
-          "budget": 200400,
-          "award_price": 168948,
-          "discount_rate": 84.3,
-          "winner": "知億有限公司",
-          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA4OTAzNTI=",
-          "official_verified": true,
-          "verification_source": "政府電子採購網決標查詢",
-          "relation_scope": "same_unit",
-          "source_unit": "新北市樹林區柑園國民小學",
-          "source_unit_id": "3.82.8.92",
-          "is_stale": false
-        }
-      ],
-      "relevance": {
-        "status": "included",
-        "category": "office_output_equipment",
-        "confidence": "high",
-        "stream": "copier",
-        "sub_type": "main"
-      }
-    },
-    {
       "city": "未分類",
       "city_source": "無法判定",
       "city_confidence": "low",
@@ -1594,86 +1594,6 @@
       }
     },
     {
-      "city": "未分類",
-      "city_source": "無法判定",
-      "city_confidence": "low",
-      "title": "116年二手影印機租賃",
-      "unit": "國立臺東專科學校",
-      "unit_id": "3.9.84",
-      "job_number": "B115011",
-      "publish_date": "2026-11-27",
-      "publish_date_confidence": "inferred",
-      "deadline": "2026-12-11",
-      "deadline_confidence": "inferred",
-      "award_date": "",
-      "budget": "無公開數據",
-      "award_price": "",
-      "stage": "正式開標",
-      "stream": "copier",
-      "sub_type": "main",
-      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=ttd-71401837.xml",
-      "history_records": [
-        {
-          "award_date": "2023-11-17",
-          "year": 2023,
-          "title": "113年二手影印機租賃",
-          "job_number": "B112010",
-          "budget": 496000,
-          "award_price": 376920,
-          "discount_rate": 76.0,
-          "winner": "沁興有限公司",
-          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA0Mjc2ODM=",
-          "official_verified": true,
-          "verification_source": "政府電子採購網決標資料查詢",
-          "relation_scope": "same_unit",
-          "source_unit": "國立臺東專科學校",
-          "source_unit_id": "3.9.84",
-          "is_stale": false
-        },
-        {
-          "award_date": "2021-01-05",
-          "year": 2021,
-          "title": "110年二手影印機租賃(第2次)",
-          "job_number": "B109070",
-          "budget": 494000,
-          "award_price": 374400,
-          "discount_rate": 75.8,
-          "winner": "富士軟片 (FUJIFILM)",
-          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20210105&fn=BDM-1-53299160.xml",
-          "official_verified": true,
-          "verification_source": "政府電子採購網決標查詢",
-          "relation_scope": "same_unit",
-          "source_unit": "國立臺東專科學校",
-          "source_unit_id": "3.9.84",
-          "is_stale": true
-        },
-        {
-          "award_date": "2019-04-10",
-          "year": 2019,
-          "title": "108、109年二手影印機租賃(第2次)",
-          "job_number": "B108005",
-          "budget": 793000,
-          "award_price": 519920,
-          "discount_rate": 65.6,
-          "winner": "正益儀器有限公司",
-          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20190410&fn=BDM-1-52742105.xml",
-          "official_verified": true,
-          "verification_source": "政府電子採購網決標查詢",
-          "relation_scope": "same_unit",
-          "source_unit": "國立臺東專科學校",
-          "source_unit_id": "3.9.84",
-          "is_stale": true
-        }
-      ],
-      "relevance": {
-        "status": "included",
-        "category": "office_output_equipment",
-        "confidence": "high",
-        "stream": "copier",
-        "sub_type": "main"
-      }
-    },
-    {
       "city": "新北市",
       "city_source": "機關地址／開標地點",
       "city_confidence": "high",
@@ -1768,6 +1688,86 @@
         "confidence": "high",
         "stream": "peripherals",
         "sub_type": "supplies"
+      }
+    },
+    {
+      "city": "未分類",
+      "city_source": "無法判定",
+      "city_confidence": "low",
+      "title": "116年二手影印機租賃",
+      "unit": "國立臺東專科學校",
+      "unit_id": "3.9.84",
+      "job_number": "B115011",
+      "publish_date": "2026-11-27",
+      "publish_date_confidence": "inferred",
+      "deadline": "2026-12-11",
+      "deadline_confidence": "inferred",
+      "award_date": "",
+      "budget": "無公開數據",
+      "award_price": "",
+      "stage": "正式開標",
+      "stream": "copier",
+      "sub_type": "main",
+      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=ttd-71401837.xml",
+      "history_records": [
+        {
+          "award_date": "2023-11-17",
+          "year": 2023,
+          "title": "113年二手影印機租賃",
+          "job_number": "B112010",
+          "budget": 496000,
+          "award_price": 376920,
+          "discount_rate": 76.0,
+          "winner": "沁興有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA0Mjc2ODM=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標資料查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "國立臺東專科學校",
+          "source_unit_id": "3.9.84",
+          "is_stale": false
+        },
+        {
+          "award_date": "2021-01-05",
+          "year": 2021,
+          "title": "110年二手影印機租賃(第2次)",
+          "job_number": "B109070",
+          "budget": 494000,
+          "award_price": 374400,
+          "discount_rate": 75.8,
+          "winner": "富士軟片 (FUJIFILM)",
+          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20210105&fn=BDM-1-53299160.xml",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "國立臺東專科學校",
+          "source_unit_id": "3.9.84",
+          "is_stale": true
+        },
+        {
+          "award_date": "2019-04-10",
+          "year": 2019,
+          "title": "108、109年二手影印機租賃(第2次)",
+          "job_number": "B108005",
+          "budget": 793000,
+          "award_price": 519920,
+          "discount_rate": 65.6,
+          "winner": "正益儀器有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20190410&fn=BDM-1-52742105.xml",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "國立臺東專科學校",
+          "source_unit_id": "3.9.84",
+          "is_stale": true
+        }
+      ],
+      "relevance": {
+        "status": "included",
+        "category": "office_output_equipment",
+        "confidence": "high",
+        "stream": "copier",
+        "sub_type": "main"
       }
     },
     {
@@ -2042,34 +2042,6 @@
           "is_stale": true
         }
       ],
-      "relevance": {
-        "status": "included",
-        "category": "office_output_equipment",
-        "confidence": "high",
-        "stream": "copier",
-        "sub_type": "main"
-      }
-    },
-    {
-      "city": "桃園市",
-      "city_source": "機關名稱",
-      "city_confidence": "high",
-      "title": "116年度彩色雷射影印機租賃財物採購案",
-      "unit": "桃園市政府警察局中壢分局",
-      "unit_id": "3.80.13.21",
-      "job_number": "ZLP-116003",
-      "publish_date": "2026-11-26",
-      "publish_date_confidence": "inferred",
-      "deadline": "2026-12-10",
-      "deadline_confidence": "inferred",
-      "award_date": "",
-      "budget": "無公開數據",
-      "award_price": "",
-      "stage": "正式開標",
-      "stream": "copier",
-      "sub_type": "main",
-      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=ttd-71396509.xml",
-      "history_records": [],
       "relevance": {
         "status": "included",
         "category": "office_output_equipment",
@@ -2491,6 +2463,34 @@
           "is_stale": true
         }
       ],
+      "relevance": {
+        "status": "included",
+        "category": "office_output_equipment",
+        "confidence": "high",
+        "stream": "copier",
+        "sub_type": "main"
+      }
+    },
+    {
+      "city": "桃園市",
+      "city_source": "機關名稱",
+      "city_confidence": "high",
+      "title": "116年度彩色雷射影印機租賃財物採購案",
+      "unit": "桃園市政府警察局中壢分局",
+      "unit_id": "3.80.13.21",
+      "job_number": "ZLP-116003",
+      "publish_date": "2026-11-26",
+      "publish_date_confidence": "inferred",
+      "deadline": "2026-12-10",
+      "deadline_confidence": "inferred",
+      "award_date": "",
+      "budget": "無公開數據",
+      "award_price": "",
+      "stage": "正式開標",
+      "stream": "copier",
+      "sub_type": "main",
+      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261126&fn=ttd-71396509.xml",
+      "history_records": [],
       "relevance": {
         "status": "included",
         "category": "office_output_equipment",
@@ -4590,7 +4590,7 @@
     "today": "2026-12-09",
     "status": "complete",
     "latest_attempt_status": "complete",
-    "latest_attempt_at": "2026-12-09 05:44",
+    "latest_attempt_at": "2026-12-09 14:51",
     "source": "政府電子採購網每日公告資料",
     "successful_dates": [
       "2026-12-09",
