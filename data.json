@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 08:32",
+  "last_updated": "2026-12-10 11:42",
   "tenders": [
     {
       "city": "新北市",
@@ -3939,8 +3939,8 @@
     ],
     "failed_dates": [],
     "maintenance": {
-      "status": "partial",
-      "last_run_at": "2026-12-09 07:42"
+      "status": "complete",
+      "last_run_at": "2026-12-10 11:42"
     }
   }
 }
