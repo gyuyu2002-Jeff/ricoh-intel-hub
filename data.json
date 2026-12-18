@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 09:37",
+  "last_updated": "2026-12-18 16:17",
   "tenders": [
     {
       "city": "新北市",
@@ -1683,6 +1683,53 @@
       }
     },
     {
+      "city": "新北市",
+      "city_source": "履約地點",
+      "city_confidence": "high",
+      "title": "116年度柑園國小影印機租賃採購",
+      "unit": "新北市樹林區柑園國民小學",
+      "unit_id": "3.82.8.92",
+      "job_number": "gyes-1151116A",
+      "publish_date": "2026-12-10",
+      "publish_date_confidence": "verified",
+      "deadline": "2026-12-16",
+      "deadline_confidence": "verified",
+      "award_date": "2026-12-18",
+      "budget": "NT$ 237,900",
+      "award_price": "NT$ 203,432",
+      "stage": "已決標",
+      "stream": "copier",
+      "sub_type": "main",
+      "tender_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzEzNzI4NTg=",
+      "winner": "知億有限公司",
+      "history_records": [
+        {
+          "award_date": "2025-05-29",
+          "year": 2025,
+          "title": "影印機租賃採購案",
+          "job_number": "gyes-1140529",
+          "budget": 200400,
+          "award_price": 168948,
+          "discount_rate": 84.3,
+          "winner": "知億有限公司",
+          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA4OTAzNTI=",
+          "official_verified": true,
+          "verification_source": "政府電子採購網決標查詢",
+          "relation_scope": "same_unit",
+          "source_unit": "新北市樹林區柑園國民小學",
+          "source_unit_id": "3.82.8.92",
+          "is_stale": false
+        }
+      ],
+      "relevance": {
+        "status": "included",
+        "category": "office_output_equipment",
+        "confidence": "high",
+        "stream": "copier",
+        "sub_type": "main"
+      }
+    },
+    {
       "city": "花蓮縣",
       "city_source": "履約地點",
       "city_confidence": "high",
@@ -1925,52 +1972,6 @@
         "confidence": "high",
         "stream": "peripherals",
         "sub_type": "printer"
-      }
-    },
-    {
-      "city": "新北市",
-      "city_source": "機關名稱",
-      "city_confidence": "high",
-      "title": "116年度柑園國小影印機租賃採購",
-      "unit": "新北市樹林區柑園國民小學",
-      "unit_id": "3.82.8.92",
-      "job_number": "gyes-1151116A",
-      "publish_date": "2026-12-10",
-      "publish_date_confidence": "inferred",
-      "deadline": "2026-12-24",
-      "deadline_confidence": "inferred",
-      "award_date": "",
-      "budget": "無公開數據",
-      "award_price": "",
-      "stage": "正式開標",
-      "stream": "copier",
-      "sub_type": "main",
-      "tender_url": "https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261210&fn=ttd-71419033.xml",
-      "history_records": [
-        {
-          "award_date": "2025-05-29",
-          "year": 2025,
-          "title": "影印機租賃採購案",
-          "job_number": "gyes-1140529",
-          "budget": 200400,
-          "award_price": 168948,
-          "discount_rate": 84.3,
-          "winner": "知億有限公司",
-          "source_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA4OTAzNTI=",
-          "official_verified": true,
-          "verification_source": "政府電子採購網決標查詢",
-          "relation_scope": "same_unit",
-          "source_unit": "新北市樹林區柑園國民小學",
-          "source_unit_id": "3.82.8.92",
-          "is_stale": false
-        }
-      ],
-      "relevance": {
-        "status": "included",
-        "category": "office_output_equipment",
-        "confidence": "high",
-        "stream": "copier",
-        "sub_type": "main"
       }
     },
     {
@@ -3758,7 +3759,7 @@
     "today": "2026-12-18",
     "status": "complete",
     "latest_attempt_status": "complete",
-    "latest_attempt_at": "2026-12-18 09:37",
+    "latest_attempt_at": "2026-12-18 16:17",
     "source": "政府電子採購網每日公告資料",
     "successful_dates": [
       "2026-12-18",
